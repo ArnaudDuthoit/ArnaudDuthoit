@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="392" viewBox="0 0 880 392" role="img" aria-label="Arnaud Duthoit, développeur web et intégrateur IA, Avesnois">
+<style>
+.l{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:17px;opacity:0;animation:in .35s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+.cur{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.l{animation:none;opacity:1}.cur{animation:none}}
+</style>
+<rect x="1" y="1" width="878" height="390" rx="12" fill="#080808" stroke="#222222"/>
+<path d="M1 13a12 12 0 0 1 12-12h854a12 12 0 0 1 12 12v23H1z" fill="#141414"/>
+<circle cx="24" cy="19" r="6" fill="#ff5f57"/><circle cx="44" cy="19" r="6" fill="#febc2e"/><circle cx="64" cy="19" r="6" fill="#28c840"/>
+<text x="440.0" y="24" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#888888">arnaud@avesnois: ~</text>
+<text x="36" y="78" class="l" style="animation-delay:0.30s"><tspan fill="#4ade80">❯</tspan> <tspan fill="#e8e8e8">whoami</tspan></text>
+<text x="36" y="108" class="l" style="animation-delay:0.75s" font-weight="700"><tspan fill="#e8e8e8">Arnaud Duthoit</tspan></text>
+<text x="36" y="138" class="l" style="animation-delay:0.95s"><tspan fill="#4ade80">développeur web &amp; intégrateur IA</tspan></text>
+<text x="36" y="176" class="l" style="animation-delay:1.15s"><tspan fill="#4ade80">❯</tspan> <tspan fill="#e8e8e8">cat methode.txt</tspan></text>
+<text x="36" y="206" class="l" style="animation-delay:1.60s"><tspan fill="#888888">1. comprendre le processus métier</tspan></text>
+<text x="36" y="236" class="l" style="animation-delay:1.80s"><tspan fill="#888888">2. automatiser ce qui doit l'être</tspan></text>
+<text x="36" y="266" class="l" style="animation-delay:2.00s"><tspan fill="#888888">3. intégrer l'IA là où elle sert vraiment</tspan></text>
+<text x="36" y="304" class="l" style="animation-delay:2.20s"><tspan fill="#4ade80">❯</tspan> <tspan fill="#e8e8e8">pwd</tspan></text>
+<text x="36" y="334" class="l" style="animation-delay:2.65s"><tspan fill="#888888">/hauts-de-france/avesnois</tspan></text>
+<text x="36" y="364" class="l" style="animation-delay:2.85s"><tspan fill="#4ade80">❯</tspan> <tspan class="cur" fill="#e8e8e8">█</tspan></text>
+</svg>
