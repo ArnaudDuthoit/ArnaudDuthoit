@@ -8,7 +8,7 @@
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/arnaud-duthoit/"><code>linkedin</code></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/ArnaudDuthoit/ma-boucle"><code>ma-boucle</code></a>
+  <a href="https://boucle.arnaudduthoit.fr"><code>ma-boucle</code></a>
 </p>
 
 ### `❯ cat parcours.txt`
@@ -43,11 +43,13 @@ processus des entreprises, là où elle fait gagner du temps.
 
 ### `❯ ./ma-boucle`
 
-<a href="https://github.com/ArnaudDuthoit/ma-boucle"><img src="assets/ma-boucle.jpg" alt="Ma Boucle : trois boucles de 10 km notées sur 100" width="100%"></a>
+<a href="https://boucle.arnaudduthoit.fr"><img src="assets/ma-boucle.jpg" alt="Ma Boucle : trois boucles de 10 km notées sur 100" width="100%"></a>
 
-**[Ma Boucle](https://github.com/ArnaudDuthoit/ma-boucle)**, mon projet perso : un générateur de boucles de course à pied.
+**[Ma Boucle](https://boucle.arnaudduthoit.fr)**, mon projet perso : un générateur de boucles de course à pied, utilisable en ligne.
 On choisit un départ et une distance, l'appli propose trois boucles notées sur 100, évite les routes dangereuses
 et exporte le tracé en GPX vers Garmin ou Strava.
+
+<sub><a href="https://boucle.arnaudduthoit.fr">Essayer Ma Boucle</a> · <a href="https://github.com/ArnaudDuthoit/ma-boucle">code source</a></sub>
 
 ---
 
